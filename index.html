@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="SmileSync">
+  <meta name="keywords" content="lip-sync, talking head generation">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmileSync: A Controllable and Lightweight Lip-Sync Framework via Stylized Motion Guidance</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-8">
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">SmileSync: A Controllable and Lightweight Lip-Sync Framework via Stylized Motion Guidance</h1>
+            <p class="is-size-5">
+              <a href="https://anonymous.4open.science/r/SmileSync-ABDC" target="_blank">
+                <i class="fab fa-github fa-lg"></i> Anonymous Code Repository
+              </a> 
+            </p>
+            <div class="column has-text-centered">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <!-- <video id="teaser" autoplay muted loop playsinline height="100%">
+          <source src="./static/videos/teaser.mp4" type="video/mp4">
+        </video> -->
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <!-- Abstract. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              For talking head generation, the generalized audio-driven lip-sync technology is important. Although recent diffusion-based works have made progress in generation quality, they rely on pre-trained models with large parameters and tend to generate average lip movements lacking diversity, which leads to difficulties in practical applications. In this paper, we propose SmileSync, a controllable and lightweight lip-sync framework, consisting of style-aware audio-driven spatial geometry construction and stylized motion-guided face renderer. To achieve personalized and style-controllable lip synchronization, a style condition mechanism is introduced. Moreover, we design a lightweight face rendering module to reduce computational resource consumption, without any large pre-trained models. By decoupling lip movements and image textures into two stages, this framework can generate lip-synced videos with better image quality and achieve specific speaking style transfer based on the reference video. Experimental results demonstrate that our method outperforms existing methods in image quality, lip synchronization and identity preservation.
+            </p>
+            <p>  </p>
+          </div>
+          <img src="./static/images/006.png">
+          <div class="content has-text-justified">
+            <p>
+              The overall framework of SmileSync. Firstly, the (a) Audio and Style Extraction module obtains the audio embedding and speaking style from reference video. Then, the (b) Stylized Audio-to-Motion Network predicts the stylized expression coefficients, which are subsequently employed to construct the spatial facial geometry. Next, the (c) Segmentation Transformation module leverages prior Masks to transform the geometry into  face segmentation. Finally, after the (d) Motion-guided Texture Generation process, the target video is generated.
+          </p>
+        </div>
+        </div>
+      </div>
+      <!--/ Abstract. -->
+    </div>
+  </section>
+
+
+
+  <section class="hero is-light is-small">
+    <div class="hero-body">
+      <h1 class="text-2xl font-bold mb-4"># Qualitative Comparison Results with other Methods</h1>
+      <div class="flex justify-center">
+          <div class="item item-vid0 w-5/5">
+              <video preload="metadata" poster="" id="000" autoplay controls muted loop playsinline width="100%">
+                  <source src="./static/videos/supp_video_crf25.mp4" type="video/mp4">
+              </video>
+          </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- <section class="hero is-light is-small">
+  <div class="hero-body">
+    <h1 class="text-2xl font-bold mb-4"># Qualitative Comparison with Large Generative Model based Method: FantasyTalking</h1>
+    <div class="flex justify-center">
+        <div class="item item-vid0 w-3/5">
+            <video preload="metadata" poster="" id="000" autoplay controls muted loop playsinline width="100%">
+                <source src="./static/videos/Demo/VS_fantasy_case01.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</div>
+</section> -->
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This website is licensed under a <a rel="license"
+                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+                Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+            <p>
+              This means you are free to borrow the <a href="https://github.com/nerfies/nerfies.github.io">source
+                code</a> of this website,
+              we just ask that you link back to this page in the footer.
+              Please remember to remove the analytics code included in the header of the website which
+              you do not want on your website.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
